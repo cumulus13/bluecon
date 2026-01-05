@@ -6,3 +6,6 @@
 
 # Added entries (1 items)
 *.ini
+
+# Added entries (1 items)
+__pycache__/
